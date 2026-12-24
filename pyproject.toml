@@ -1,0 +1,21 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "tornado-plandalf"
+version = "1.0.0"
+description = "Plandalf Checkouts and Deadline timers for Tornado"
+authors = [{ name = "Plandalf" }]
+license = "MIT"
+license-files = ["LICENSE"]
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["tornado>=6.6,<7", "markupsafe>=2.1", "pydantic>=2.10,<3"]
+classifiers = ["Programming Language :: Python :: 3"]
+
+[project.urls]
+Source = "https://github.com/plandalf/tornado-plandalf"
+
+[tool.hatch.build.targets.sdist]
+include = ["/src", "/tests/test_plugin.py", "/README.md", "/LICENSE", "/logo.png", "/CHANGELOG.md", "/pyproject.toml"]
